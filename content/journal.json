@@ -558,5 +558,12 @@
     "contenu": "Aucun post en attente",
     "decision": "Rien à faire",
     "raison": "Calendrier vide ou tout déjà publié"
+  },
+  {
+    "date": "2026-12-06T23:00:12.372Z",
+    "type": "Publication",
+    "contenu": "Aucun post en attente",
+    "decision": "Rien à faire",
+    "raison": "Calendrier vide ou tout déjà publié"
   }
 ]
